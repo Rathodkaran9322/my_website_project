@@ -1,4 +1,4 @@
-import React from "react";
+import { Link } from "react-router-dom";
 import book1 from "../assets/book1.jpeg";
 import book2 from "../assets/book2.jpeg";
 import book3 from "../assets/book3.jpeg";
@@ -65,14 +65,14 @@ function Service() {
                 </div>
                 <p className="card-text text-muted mb-4">{service.description}</p>
                 <div className="mt-auto d-flex gap-2">
-                  <a href="/product" className="btn btn-success">
+                  <Link to="/product" className="btn btn-success">
                     <i className="bi bi-bag-fill me-1"></i>
                     Browse Books
-                  </a>
-                  <a href="/contact" className="btn btn-outline-secondary">
+                  </Link>
+                  <Link to="/contact" className="btn btn-outline-secondary">
                     <i className="bi bi-chat-dots-fill me-1"></i>
                     Ask a Question
-                  </a>
+                  </Link>
                 </div>
               </div>
             </div>

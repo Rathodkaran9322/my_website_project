@@ -1,4 +1,4 @@
-import React from "react";
+import { Link } from "react-router-dom";
 import aboutimg from "../assets/aboutimg.jpeg";
 import "../assets/css/home.css";
 
@@ -35,14 +35,14 @@ function About() {
               make us a trusted choice for learners and exam aspirants.
             </p>
             <div className="d-flex flex-wrap gap-2 mt-3">
-              <a href="/product" className="btn btn-primary px-4 py-2 fw-semibold">
+              <Link to="/product" className="btn btn-primary px-4 py-2 fw-semibold">
                 <i className="bi bi-bag-check-fill me-2"></i>
                 Explore Books
-              </a>
-              <a href="/contact" className="btn btn-outline-secondary px-4 py-2 fw-semibold">
+              </Link>
+              <Link to="/contact" className="btn btn-outline-secondary px-4 py-2 fw-semibold">
                 <i className="bi bi-telephone-fill me-2"></i>
                 Contact Us
-              </a>
+              </Link>
             </div>
           </div>
         </div>

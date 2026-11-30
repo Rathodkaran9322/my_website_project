@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import { useState } from "react";
 import book1 from "../assets/book1.jpeg";
 import book2 from "../assets/book2.jpeg";
 import book3 from "../assets/book3.jpeg";
@@ -51,7 +51,7 @@ const allBooks = [
   {
     id: 6,
     title: "MPSC Rajyaseva Mains Guide 2025-26",
-    subtitle: "Updated Syllabus Guide + UPSC, Banking & SSC Reference",
+    subtitle: "Latest Syllabus Guide + UPSC, Banking & SSC Reference",
     price: "₹699",
     category: "Exams",
     image: book6

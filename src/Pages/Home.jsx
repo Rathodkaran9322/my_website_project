@@ -1,5 +1,3 @@
-import React from "react";
-
 import slider1 from "../assets/slider1.jpeg";
 import slider2 from "../assets/slider2.jpeg";
 import slider3 from "../assets/slider3.jpeg";
@@ -18,21 +16,21 @@ const bookCategories = [
   {
     title: "Coding & IT Programming",
     description:
-      "HTML, CSS, JavaScript, Python, C Language, DSA, OS, CN ani DBMS chi sampurna pustake.",
+      "Complete books for HTML, CSS, JavaScript, Python, C Language, DSA, OS, CN, and DBMS.",
     icon: "bi-code-slash",
     image: book3
   },
   {
     title: "MPSC, UPSC & Govt Exams",
     description:
-      "MPSC Rajyaseva Purva & Mukhya Pariksha, SSC CGL, IBPS PO/Clerk ani Railway exam guides.",
+      "Preparation guides for MPSC Prelims & Mains, SSC CGL, IBPS PO/Clerk, and Railway exams.",
     icon: "bi-award",
     image: book2
   },
   {
     title: "Medical & Clinical Science",
     description:
-      "Gray's Anatomy, Physiology, Biochemistry, Pharmacology ani Pathology reference books.",
+      "Reference books for Anatomy, Physiology, Biochemistry, Pharmacology, and Pathology.",
     icon: "bi-heart-pulse",
     image: book4
   }
@@ -47,8 +45,8 @@ const featuredBooks = [
     image: book1
   },
   {
-    title: "Maharashtra MPSC Purva Pariksha Guide",
-    subtitle: "Itihas, Bhugol, Rajyaghatana, Arthavyavastha & Chalu Ghadamodi",
+    title: "Maharashtra MPSC Prelims Guide",
+    subtitle: "History, Geography, Polity, Economy & Current Affairs",
     price: "₹649",
     category: "MPSC Prelims",
     image: book2
@@ -75,7 +73,7 @@ const featuredBooks = [
     image: book5
   },
   {
-    title: "MPSC Rajyaseva Mukhya Pariksha 2025-26",
+    title: "MPSC Rajyaseva Mains Guide 2025-26",
     subtitle: "Latest Syllabus Guide + UPSC, Banking & SSC Reference",
     price: "₹699",
     category: "MPSC Mains",
@@ -170,12 +168,12 @@ function Home() {
             <div className="col-md-4 mb-3 mb-md-0">
               <i className="bi bi-house-door-fill fs-2 text-warning d-block mb-1"></i>
               <h3 className="fw-bold text-warning mb-0">5,000+</h3>
-              <small className="text-light">Books & Exam Guides</small>
+              <small className="text-light">Books &amp; Exam Guides</small>
             </div>
             <div className="col-md-4 mb-3 mb-md-0">
               <i className="bi bi-people-fill fs-2 text-warning d-block mb-1"></i>
               <h3 className="fw-bold text-warning mb-0">2,500+</h3>
-              <small className="text-light">Happy Students & Readers</small>
+              <small className="text-light">Happy Students &amp; Readers</small>
             </div>
             <div className="col-md-4">
               <i className="bi bi-patch-check-fill fs-2 text-warning d-block mb-1"></i>
@@ -203,18 +201,18 @@ function Home() {
             </span>
             <h1 className="fw-bold mb-3">
               <i className="bi bi-book-half me-2 text-primary"></i>
-              Our Story & Passion for Reading
+              Our Story &amp; Passion for Reading
             </h1>
 
             <p className="text-muted">
-              <strong>Karan Book Store</strong> madhe tumche swagat ahe. Amchya
-              kade Coding & IT Programming, MPSC / UPSC / SSC competitive exams,
-              ani Medical reference books ekach thikani upalabdh ahet.
+              Welcome to <strong>Karan Book Store</strong>. We bring together Coding &amp;
+              IT Programming, MPSC, UPSC, SSC competitive exam guides, and Medical
+              reference books in one convenient place.
             </p>
 
             <p className="text-muted">
-              Vidyarthi ani vachakanna yogya kimmatit, navin syllabus pramane
-              pramanik pustake milavi ha amcha mukhya uddesh ahe.
+              Our mission is to help students and readers access genuine, updated
+              syllabus books at fair prices.
             </p>
 
             <a href="#products" className="btn btn-primary px-4 py-2 fw-semibold">
@@ -225,7 +223,7 @@ function Home() {
         </div>
       </section>
 
-      {/* MISSION & VISION WITH COLORS */}
+      {/* MISSION & VISION */}
       <section className="bg-light py-5">
         <div className="container">
           <div className="row g-4">
@@ -234,8 +232,8 @@ function Home() {
                 <i className="bi bi-bullseye fs-1 text-primary mb-2"></i>
                 <h2 className="fw-bold text-primary">Our Mission</h2>
                 <p className="text-muted mb-0">
-                  Pratyek vidyarthyala ani vachakala quality books, updated
-                  exam guides, ani fast delivery yogya darat pradan karne.
+                  Provide quality books, updated exam guides, and prompt service
+                  at student-friendly prices.
                 </p>
               </div>
             </div>
@@ -245,8 +243,8 @@ function Home() {
                 <i className="bi bi-eye-fill fs-1 text-warning mb-2"></i>
                 <h2 className="fw-bold text-warning">Our Vision</h2>
                 <p className="text-muted mb-0">
-                  Karan Book Store la vachakancha ani spardha pariksha
-                  vidyarthyancha sarvat vishwasu book store banavne.
+                  Make Karan Book Store the most trusted bookstore for readers and
+                  competitive exam aspirants.
                 </p>
               </div>
             </div>
@@ -262,10 +260,10 @@ function Home() {
           </span>
           <h1 className="fw-bold mb-2">
             <i className="bi bi-journals me-2 text-success"></i>
-            Popular Books & Exam Guides
+            Popular Books &amp; Exam Guides
           </h1>
           <p className="text-muted mb-0">
-            Tumchya abhyas ani vachanasathi nivdak pustake
+            Curated books for your studies and everyday reading
           </p>
         </div>
 
@@ -291,7 +289,7 @@ function Home() {
                       type="button"
                       className="btn btn-primary btn-sm px-3"
                       onClick={() =>
-                        alert(`"${book.title}" (${book.price}) cart madhe add zala ahe!`)
+                        alert(`"${book.title}" (${book.price}) has been added!`)
                       }
                     >
                       <i className="bi bi-cart-plus-fill me-1"></i>
@@ -314,9 +312,9 @@ function Home() {
             <div className="col-md-4">
               <div className="card border-0 shadow-sm p-4 h-100 info-card">
                 <i className="bi bi-shield-check fs-1 text-success mb-2"></i>
-                <h4 className="fw-bold">Genuine & Clear Print</h4>
+                <h4 className="fw-bold">Genuine &amp; Clear Print</h4>
                 <p className="text-muted mb-0">
-                  High-resolution print ani clear layouts vachanyasathi soppe.
+                  Crisp print quality and clean layouts for comfortable reading.
                 </p>
               </div>
             </div>
@@ -326,7 +324,7 @@ function Home() {
                 <i className="bi bi-collection fs-1 text-primary mb-2"></i>
                 <h4 className="fw-bold">All Subjects in One Place</h4>
                 <p className="text-muted mb-0">
-                  Coding, MPSC/UPSC, Medical ani general knowledge chi sarva pustake.
+                  Coding, MPSC/UPSC, Medical, and general reference books.
                 </p>
               </div>
             </div>
@@ -336,7 +334,7 @@ function Home() {
                 <i className="bi bi-headset fs-1 text-warning mb-2"></i>
                 <h4 className="fw-bold">Student Friendly Support</h4>
                 <p className="text-muted mb-0">
-                  Konte hi pustak kinva batch order sathi tvarit madat.
+                  Quick help for single book inquiries or batch orders.
                 </p>
               </div>
             </div>
@@ -351,7 +349,7 @@ function Home() {
             <i className="bi bi-grid-fill me-1"></i>Services
           </span>
           <h1 className="fw-bold mb-2">Book Categories</h1>
-          <p className="text-muted mb-0">Tumchya field nusar category nivda</p>
+          <p className="text-muted mb-0">Select a category based on your field</p>
         </div>
 
         <div className="row g-4">
@@ -390,7 +388,7 @@ function Home() {
               Contact Us
             </h1>
             <p className="text-muted mb-0">
-              Pustakachi mahiti kinva order sathi message pathva kinva map var location paha
+              Send a message for book inquiries or orders, or check our location on the map
             </p>
           </div>
 
@@ -401,7 +399,7 @@ function Home() {
                 <form
                   onSubmit={(e) => {
                     e.preventDefault();
-                    alert("Dhanyawad! Tumcha message amhala milala ahe.");
+                    alert("Thank you! Your message has been received.");
                     e.target.reset();
                   }}
                 >

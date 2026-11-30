@@ -1,12 +1,12 @@
-import { Routes, Route } from 'react-router-dom'
-import "./App.css"
-import Footer from "./components/Footer"
-import Header from "./components/Header"
-import Home from "./Pages/Home"
-import About from "./Pages/About"
-import Service from "./Pages/Service"
-import Product from "./Pages/Product"
-import Contact from "./Pages/Contact"
+import { Routes, Route } from "react-router-dom";
+import "./App.css";
+import Footer from "./components/Footer";
+import Header from "./components/Header";
+import Home from "./Pages/Home";
+import About from "./Pages/About";
+import Service from "./Pages/Service";
+import Product from "./Pages/Product";
+import Contact from "./Pages/Contact";
 
 function App() {
   return (
@@ -24,4 +24,4 @@ function App() {
   );
 }
 
-export default App
+export default App;
