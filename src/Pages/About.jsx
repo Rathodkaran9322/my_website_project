@@ -90,7 +90,7 @@ function About() {
               <i className="bi bi-shield-check fs-1 text-success mb-2"></i>
               <h4 className="fw-bold">Genuine Editions</h4>
               <p className="text-muted mb-0">
-                Authentic and latest syllabus books with crisp, easy-to-read pages.
+                Authentic and latest syllabus books with crisp, easy-to-read .
               </p>
             </div>
           </div>
