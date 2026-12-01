@@ -26,31 +26,26 @@ const Header = () => {
             <ul className="navbar-nav ms-auto gap-md-2 align-items-md-center">
               <li className="nav-item">
                 <NavLink to="/" end className="nav-link nav-link-black">
-                  <i className="bi bi-house-door-fill me-1"></i>
                   Home
                 </NavLink>
               </li>
               <li className="nav-item">
                 <NavLink to="/about" className="nav-link nav-link-black">
-                  <i className="bi bi-info-circle-fill me-1"></i>
                   About Us
                 </NavLink>
               </li>
               <li className="nav-item">
                 <NavLink to="/service" className="nav-link nav-link-black">
-                  <i className="bi bi-grid-fill me-1"></i>
                   Services
                 </NavLink>
               </li>
               <li className="nav-item">
                 <NavLink to="/product" className="nav-link nav-link-black">
-                  <i className="bi bi-bag-fill me-1"></i>
                   Products
                 </NavLink>
               </li>
               <li className="nav-item">
                 <NavLink to="/contact" className="nav-link nav-link-black">
-                  <i className="bi bi-telephone-fill me-1"></i>
                   Contact Us
                 </NavLink>
               </li>
